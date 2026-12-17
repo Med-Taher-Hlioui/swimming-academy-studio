@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 export function PageHeading({ title, description, action }: { title: string; description: string; action?: ReactNode }) {
   return <div className="mb-7 flex min-w-0 flex-wrap items-end justify-between gap-4">
-    <div className="min-w-0"><p className="eyebrow">ACADEMY WORKSPACE</p><h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl xl:text-4xl">{title}</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600">{description}</p></div>{action}
+    <div className="min-w-0"><p className="eyebrow">ESPACE ACADÉMIE</p><h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl xl:text-4xl">{title}</h1><p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600">{description}</p></div>{action}
   </div>;
 }
 export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {

@@ -9,7 +9,7 @@ import { DemoBanner } from "@/features/demo/demo-banner";
 import { DemoGuide } from "@/features/demo/demo-guide";
 
 const navigation = [
-  ["/dashboard", "Overview", "◫"], ["/swimmers", "Swimmers", "○"], ["/groups", "Groups", "▦"],
+  ["/dashboard", "Overview", "◫"], ["/roles", "Quatre espaces", "◇"], ["/swimmers", "Swimmers", "○"], ["/groups", "Groups", "▦"],
   ["/attendance", "Attendance", "✓"], ["/registrations", "Registrations", "▤"], ["/shark-ai", "SHARK AI", "✧"], ["/settings", "Settings", "⚙"],
 ];
 function MobileNavigation() {

@@ -16,9 +16,14 @@ export function localAdminConfig(env: Env = process.env) {
 export function localParentConfig(env: Env = process.env) {
   return env.SHARK_LOCAL_PARENT === "1" ? localConnection(env) : null;
 }
+/** Coach workspace: local loopback only in Phase 9 (no Vercel Preview wiring). */
+export function localCoachConfig(env: Env = process.env) {
+  return env.SHARK_LOCAL_COACH === "1" ? localConnection(env) : null;
+}
 const localCookies = { sameSite: "lax", httpOnly: true, secure: false } as const;
 export const localAdminCookies = { ...localCookies, name: "shark-local-admin", path: "/admin" } as const;
 export const localParentCookies = { ...localCookies, name: "shark-local-parent", path: "/parent" } as const;
+export const localCoachCookies = { ...localCookies, name: "shark-local-coach", path: "/coach" } as const;
 
 
 export const previewBranch = "preview/academy-dev";
@@ -44,7 +49,11 @@ export function workspaceAdminConfig(env: Env = process.env) {
 export function workspaceParentConfig(env: Env = process.env) {
   return onVercel(env) ? previewConnection(env) : localParentConfig(env);
 }
-export function workspaceCookies(role: "admin" | "parent", env: Env = process.env) {
-  const options = role === "admin" ? localAdminCookies : localParentCookies;
+/** Coach workspace: same rules as Parent. Local loopback, or the dedicated development Preview branch only. */
+export function workspaceCoachConfig(env: Env = process.env) {
+  return onVercel(env) ? previewConnection(env) : localCoachConfig(env);
+}
+export function workspaceCookies(role: "admin" | "parent" | "coach", env: Env = process.env) {
+  const options = role === "admin" ? localAdminCookies : role === "coach" ? localCoachCookies : localParentCookies;
   return onVercel(env) ? {...options,name:"shark-preview-"+role,secure:true} : options;
 }

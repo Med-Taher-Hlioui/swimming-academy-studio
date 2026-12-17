@@ -1,0 +1,169 @@
+decision,path,action,inventory_blob,reason,scan_notes
+APPROVED,.env.example,add,6941433ac5f0e839ed342165c26bd4ad83306642,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,.github/workflows/preview-checks.yml,add,b9024746c46a6a9e298b3bc01c378fec29cd4ad2,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,.gitignore,modify,e938ea0333bddf2440fdb23cc0c2d2b4037fc331,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,.vercelignore,modify,97bfc48192bd15e9989697a2547eb7a14f791002,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,README.md,modify,4da024c0bbd636709d629baa9cf1438f53c3777d,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,eslint.config.mjs,modify,6ebf60af379b2f23f565306f837724a759ac09a5,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,next.config.ts,modify,b8dfd74bba814bee1a25cd80cc45798608d44f1e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,package-lock.json,modify,c848b73e7b74b4502e46179394216a96e00b1c76,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,package.json,modify,f42b8e26deae648f417ea5365c4fc2db88144630,"Media-safe Preview source, verified locally; publication awaits final approval.",
+EXCLUDE,scripts/admin-browser-smoke.mjs,add,9c5c2e18a269a417fa49f9498c9f23d029aa68c0,Local-only test/media harness.,
+EXCLUDE,scripts/admin-fixtures.mjs,add,ece94f4108f49c2059debbfd45cd2efcd660d2f9,Local-only test/media harness.,
+APPROVED,scripts/browser-smoke.mjs,modify,e5ab57a1a5c9be3f4e67c75172ae2e2ce4eec15f,"Media-safe Preview source, verified locally; publication awaits final approval.",
+EXCLUDE,scripts/import/check_local_provenance.py,add,e405038067dc6d3312c147ec3540796fa4ff61b5,Local-only test/media harness.,
+APPROVED,scripts/import/shark_import.py,add,20b9c44f11ce9f3a8fd85a4186f90bc18071060b,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,scripts/import/test_shark_import.py,add,bf46d5cc6916a8b25e227706953a9dbc4a59d0d1,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,scripts/import/xlsx_reader.py,add,bdb325511626ceaf698598da2ef1a70182090fdc,"Media-safe Preview source, verified locally; publication awaits final approval.",
+EXCLUDE,scripts/parent-browser-smoke.mjs,add,b3e31f6b0fe3be868c28628cbea927f5fc0c186e,Local-only test/media harness.,
+EXCLUDE,scripts/parent-fixtures.mjs,add,1ac57ed008df4c8656362f38bea834e479422824,Local-only test/media harness.,
+EXCLUDE,scripts/prepare-public-media.mjs,add,107dde92620db42ff5251c6be054d3cfa2640f45,Local-only test/media harness.,
+APPROVED,scripts/preview-security-check.mjs,add,d141a1e881219839fc81d862066b01c5fc311334,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,scripts/preview/seed.sql,add,423988609ea617f86a4b92125dc22e6a9e139ee7,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(public)/inscription/page.tsx,add,5e4e22b7e91b2bc4c39e9cbcb78389e2ef7d2efb,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(public)/layout.tsx,add,14595ae615ca4b5b2878c1865e1d68c3a3688c53,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(public)/page.tsx,add,34243866de61938f112d806d8ea2a6e28430473a,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/attendance/page.tsx,add,5d908abcc474c29a7ca27c7400ffd50ebfbfdbf0,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/dashboard/page.tsx,add,2ad205968315447b441483e2f16f3a11cd0f6aef,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/error.tsx,add,a7ca15a2405c0f1e64008fd0d2344e06301c647a,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/groups/page.tsx,add,47fb3c45f5f44cf503204c1dab8dcae181330119,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/layout.tsx,add,3d5bddd53a55a636fa057faee80a7fcb08873999,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/loading.tsx,add,627d01292a95705ab0b9f1a5a6c374055900a5a9,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/registrations/page.tsx,add,1750e9b0e9f2d4e38f54d835fe7328593be6cca5,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/settings/page.tsx,add,30c0a8f88f45747343ac9fc4800da376ca24f954,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/shark-ai/page.tsx,add,701310884f2c348918581110054493088a30e4c9,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/(workspace)/swimmers/page.tsx,add,9917206eb75cd74d608ce617afd490ad812f279e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/admin/[[...section]]/page.tsx,add,84c51636d1791e7858cbf8e5641571f62e88f248,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/admin/invitations/page.tsx,add,99ec063a86140141d076ee18c1237f9d544ab972,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/admin/layout.tsx,add,ad2130b722ac6fef3d9d437e4cfb6f2656f262ab,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/admin/login/page.tsx,add,605c19f78cf5a84abcd6d263cba6d74ba1a0b5db,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/attendance/page.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/error.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/groups/page.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/layout.tsx,modify,f36b5f560dc996f3476efe3149ad9d5777d67a24,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/loading.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/not-found.tsx,modify,c9bc79d9d089ad866638ba97c13d7f2908a8c54b,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/page.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/parent/auth/callback/route.ts,add,c678f0b892cb85904375136ab218db7b7eccdc8c,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/parent/children/[id]/page.tsx,add,76e641fad133b1cae23c054eb5279115cd74afb9,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/parent/invite/page.tsx,add,dc8ae1f91b2338169595f43e4457f083d6b3da54,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/parent/layout.tsx,add,e0ac6fdfaeeae9a363a1c552e9676b1962965d01,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/parent/login/page.tsx,add,4655f5054c9e29888d2b4b2adccbd36268c8cb6c,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/parent/page.tsx,add,8d42b1d4a9aad321c8f9131f8732a09f149dad15,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/registrations/page.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/settings/page.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/shark-ai/page.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/app/swimmers/page.tsx,delete,,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/components/app-shell.tsx,modify,9ebf157c5cf2a91f5cd556167812e1fdf4a8c892,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/config/public-media-manifest.json,add,38754458918e2dc57b5ecfe71f2f0249c49a0739,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/config/public-media.ts,add,0bbe465335560bd508ccadeb91bbd6ae16aca769,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/config/public-site.ts,add,6e9824ed58c825c62d4831598bd3cc9dc96217ad,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/access.ts,add,856ad83dc70738d7ade2bbb9302325815b4fe5b2,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/actions.ts,add,e0079935b7be0c9c58edbd9a47c39182b6f6c485,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/operations.tsx,add,151c94c039563f190713fd1a28ced3554b3d3279,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/parent-invitation-form.tsx,add,4a919f7ebc5bc19c7c6dda9f11c8a3ee5936750e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/parent-invitations.ts,add,b5dc33beb607f0745ff830af9cd2231c876e408f,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/preview-action.ts,add,307fb9790b8e242bf23215d1c8ba3c77a94d2aad,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/preview-panel.tsx,add,1cfeebc59bc8854292d06733291c2cae6147678e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/preview.ts,add,285219bce851374cd9d9062f658a15df6dc6c6c2,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/reads.ts,add,8aef641812a8175bbcb29f274e2dbf104fc925c7,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/ui.tsx,add,7752fe96f0b1e6ad160cc51b8e741a6b1de18f30,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/admin/views.tsx,add,72c5673671011a84d9325f54d5f4a75ed0736644,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/backend/access.ts,add,01137e0dec8dc0a9a3ef2753243f332e34cc08d4,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/backend/contracts.ts,add,8433ac62009d5d505778108cb358bcda1965f46f,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/backend/repositories.ts,add,00da7c77f9c15882ea747fc116b58aad60d43737,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/backend/server.ts,add,2441f2c57d7a5984a67edaa80b26aa4968fdd27b,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/backend/validation.ts,add,7c54438d08df54dab3edfa48f23148bcb6d4f25f,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/parent/access.ts,add,d23e0596cb9f64e14202147b1cc6989d206581ca,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/parent/actions.ts,add,e27c0b68a46026d5c0385dcefbfaaba1c817ab1f,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/parent/dashboard.tsx,add,0aad9153ca7c5c66799354cd6511ab7542d1ee83,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/parent/rules.ts,add,69ef5be396c79e6fc2fef85cde15489bd920eccd,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/academy/parent/ui.tsx,add,2424b4ce3d57bda38b87906c85f9943c88e23380,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/demo/demo-guide.tsx,modify,f3af1121ac7fbeb6b48a26c0c38d1f1089b99732,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/demo/guide-model.ts,modify,6bae6c76ca4aeba44c6b292cbc10b76651529a9f,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/coach-carousel.tsx,add,07e6c33aadf12a7ed4d1c5ba060dd6a25856b317,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/contact-links.ts,add,71022bb1c180c1433a4f8708d4f3f3bdef3a084a,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/experience.module.css,add,ce1436fa298c8793de6132ee97fbd30ddad740be,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/featured-video.tsx,add,70e898d933b018b3a406ffa0e95df1de7b4d5632,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/hero.module.css,add,641b4d5d6512c5d12b2f3c2a72628ad067542340,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/location-links.ts,add,0ae75e3a557369522662148dae1cbe762bf53dc6,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/location-map.tsx,add,0f5de7508dd847a2e24faf3b7d3a378ebcbbca0d,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/media-photo.tsx,add,a75ae60181c47c840d56109cc53f08a31fbf64b0,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/motion-preferences.ts,add,619fa07d64362855920899d886504869e1c4ff52,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/motion.module.css,add,8b8f8dc5fc7bc67baeb134240e61da9d7f394df5,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/photo-placeholder.tsx,add,3ba36e3dbdf13b59e4ee700969211e55fc1c9e5e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/program-explorer.tsx,add,d20ba83ee8dccaa7d90473df648f3ab1bf569649,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/public-components.tsx,add,08e519e70b3226785c9660724acc45ee541e1496,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/public-motion.tsx,add,7563bf8cb23b9c5c129268042ab53b155999703e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/public-navigation.tsx,add,8bd8a8bfd87244b77cab4eb139240b1488efc9d7,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/public-site.module.css,add,f346c326ad7b77594fa075c0c52f9dd4193dc51e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/registration-content.ts,add,ed7852707cf1ecebefec5fb0906004103dbfff2c,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/registration.module.css,add,71910234f6e2634b70b597496b5ecd22a20f2d0e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/shark-motion.tsx,add,d73772f6ccd0145a6c84195539383ccf1a13ab91,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/trial-request-model.ts,add,fc80477f5bc250e87529ee354e35dd38ee1d5a80,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/features/public-site/trial-session-request.tsx,add,56885d248aece5d0716608da4ec5b6ba7d821f7b,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/lib/supabase/client.ts,add,93b5bbfc5b45c77d96fba9d0a72e8028c474ca76,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/lib/supabase/config.ts,add,9fa539fbe97b224b2f9d33e60ee3f18bd2fe29ef,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/lib/supabase/local-admin-config.ts,add,e67a60cdd4ac1bc96b87894e0d45ff299444c89a,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/lib/supabase/local-admin.ts,add,d822d9ee9da6f35f246c25ec965f8f0c58b0b823,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/lib/supabase/proxy.ts,add,7a299acc7149c943d0aea26ed3a090aba11d9b9b,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/lib/supabase/server.ts,add,2e42a4825d548209c26bb322fefdf9d155d20145,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,src/proxy.ts,add,6ba0a6555f6ed13c720a7f203f64b8d72d4a54d3,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/.gitignore,add,ad9264f0b14b294627f8e77383875c994af54865,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/config.toml,add,16b23baa5d6bc8fcda128a5a16525c008fb4b429,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/migrations/20261112001125_academy_tables.sql,add,b8857a65133825ec7fff803c4c610afce818c11e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/migrations/20261112001131_academy_integrity.sql,add,6d0d935ebf7ae74cc1e5d5ceec1cbf6d85ccfe59,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/migrations/20261112001137_academy_security.sql,add,d77450e8434abe03b4cadab3542ab279c6296adb,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/migrations/20261112001143_academy_operations.sql,add,6058839a273a7ad764b0c267476739570dffa015,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/migrations/20261112001200_shark_extension_tables.sql,add,a0cf3d32b306764024b608add04469008077cb19,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/migrations/20261112001201_shark_extension_operations.sql,add,c070ce9bfbd7117060dd7b818e33db3e9e253314,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/migrations/20261112230845_parent_portal.sql,add,a4cd1912f3cc11f3c72240aeb4d350d70d72884a,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/tests/database/academy_security.test.sql,add,c46babf24d3ae5fd5713c9fb65afb7d67e45f531,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/tests/database/parent_portal.test.sql,add,38be360463d5af8ee65eea51b7be51eee2ab6f4e,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,supabase/tests/database/shark_extensions.test.sql,add,844015883bc2639efa9788c41cb3678f3a86d7c5,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/academy-backend.test.ts,add,247cd63cab921692381c32546f35e1b686b3dd2c,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/admin-integration.test.ts,add,fb1afcbc707bd67b10f649fbedf8b3da2df25d97,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/location-links.test.ts,add,cadd292a89314eb4a8d17627db0f1d2e8ed2b5ad,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/owner-demo.test.ts,modify,ee12656906747ab8ca2acb82a31210ce7e9098f8,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/parent-portal.test.ts,add,00bda82a64f6d55757cc4712fc49d2ac516676cb,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/preview-config.test.ts,add,9ce2adcc113e2c6f3bf4a2f7861460360470f990,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/public-contact.test.ts,add,98b73ed77484eca4451d8440bf38eccace894e26,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/public-media.test.ts,add,f7ac95a3ba31e362c29bde82d50a8329c4490b33,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/supabase-config.test.ts,add,cc2ac0180692d728ce03f8f55b32c9392b7a84fb,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tests/trial-request.test.ts,add,39b98d53824afe8fbdedee950398c2cf9f672eed,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,tsconfig.json,modify,7785e421834eebbef444a996ae90534c9ffcb369,"Media-safe Preview source, verified locally; publication awaits final approval.",
+APPROVED,vercel.json,add,6ee93a0337a68abae8d90eb2171f9aaab256e38b,"Media-safe Preview source, verified locally; publication awaits final approval.",
+EXCLUDE,public/brand/shark-aquatics-logo.jpg,keep-local,266456e2645990cbd6ba3debd9eec9ce91796cd1,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/coaches/hatem.webp,keep-local,a9ce17baccaf2a8fbe2c0e67a43f1addbcc8a8a1,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/coaches/mehdi-b.webp,keep-local,0e5b3182c7ba8d70070bcf2223e4fd7c46617f57,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/coaches/taher.webp,keep-local,7237a354f2d6b7a2a356498dd8f329cbab4e28c9,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/decor/hero-shark.webp,keep-local,55b5664544bfba10c03e2509cd2102761897eb04,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/decor/hero-water.webp,keep-local,98db13f917bf5ac370c12956ceccdb7cfed6eee2,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/academy-personal-coaching-320.webp,keep-local,e3803e18d72eecea42e2b997b620fa48c7b9fcd0,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/academy-personal-coaching-480.webp,keep-local,e522f36f52d385d24ed98a0bdd9de76a493d1a10,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/academy-personal-coaching-640.webp,keep-local,dc09a026d8eb5e738e3cf95d4002bd71b9bf2e99,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/academy-personal-coaching-960.webp,keep-local,537a3e464b4dac981521f8a72e41e80e5706a801,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/hero-swimming-lesson-320.webp,keep-local,040224772ec8021fa078f616918f71b791f69d0e,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/hero-swimming-lesson-480.webp,keep-local,db3e6aa9ee0a4da052cdd1be86ad12f10aaae624,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/hero-swimming-lesson-640.webp,keep-local,cdab67591895a720f43ac7f705b512814b06cab8,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/hero-swimming-lesson-960.webp,keep-local,222b264a12b5cae6d86a5aba89caf55c82d4aefe,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/location-indoor-pool-320.webp,keep-local,eda1686ab564eee022092b5f13bf6f2389f878a2,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/location-indoor-pool-480.webp,keep-local,cb3d6db000320207bd0257c645e0d872508ade03,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/location-indoor-pool-640.webp,keep-local,50e440e9dc60fb9a31d7f602c06c343ddd096167,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/location-indoor-pool-960.webp,keep-local,ee888a23fe46a0c54140e0b98373f16973557f18,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-group-coaching-320.webp,keep-local,9821145bf6d81133113b3c77aa32de274b30d17e,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-group-coaching-480.webp,keep-local,c33992f81b4eac2e0f360837ea261177d9ce9779,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-group-coaching-640.webp,keep-local,7b8fe2311e9c4ea264e7ac9fa7e8b5e1ff31ebfc,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-group-coaching-960.webp,keep-local,482e77d5c30a4e6dd9dd8c9fbbeac923b65871ca,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-swimming-technique-320.webp,keep-local,34e9f8a9e8db1fbfda3459eb8e8c3df8bc943e12,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-swimming-technique-480.webp,keep-local,d5d787c0ce7db8ad41a3e166bae0a1427f84fec6,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-swimming-technique-640.webp,keep-local,80fa7be845c017db916347db3d786b3b53fcef2c,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/program-swimming-technique-960.webp,keep-local,c90d44cabf73644c253aec50b800747cd3ed1e50,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/trial-swimming-session-320.webp,keep-local,82f0107e312066c26e94f0bd493fb8db955e0018,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/trial-swimming-session-480.webp,keep-local,78160889a0910bc933c7253800251fb7095e4bd4,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/trial-swimming-session-640.webp,keep-local,88e9fc903848dd06b69bbfc19b7a65f7349bd88c,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/photos/trial-swimming-session-960.webp,keep-local,681b18ffac3e45ad3523689cec21da740f511e1a,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/posters/academy-story-preview.webp,keep-local,f43dcc3e8b89724e32de80fa29615899db18692a,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/posters/hero-motion-preview.webp,keep-local,d5d10e8ae89f616756304ac95fc171259f88b4d6,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/videos/academy-story-preview.mp4,keep-local,46d5e704222691e49044e7e821356ec76b2e4147,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.
+EXCLUDE,public/media/videos/hero-motion-preview.mp4,keep-local,45c87368d78b8351a838873de3b2e43bb5eddf9b,Uncleared original media preserved locally; neutral placeholders used instead.,No source commit or deployment upload.

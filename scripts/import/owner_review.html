@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; img-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Shark Aquatics — Revue privée du classeur</title>
+<style>
+:root { font-family:system-ui,sans-serif; color:#132c43; background:#edf5f8; line-height:1.5; }
+* { box-sizing:border-box; }
+body { margin:0; }
+header { background:#08283e; color:white; padding:2rem max(1rem,calc((100% - 1200px)/2)); }
+h1 { font-size:clamp(1.5rem,4vw,2.25rem); margin:.3rem 0; }
+h2 { font-size:1.3rem; } h3 { font-size:1.05rem; }
+main { max-width:1232px; margin:auto; padding:1rem; }
+section,details.row { background:white; border:1px solid #ccdde5; border-radius:12px; margin:1rem 0; padding:1rem; }
+summary { cursor:pointer; font-weight:700; padding:.4rem; }
+label { display:flex; flex-direction:column; gap:.3rem; font-weight:600; }
+input,select,button { font:inherit; padding:.6rem; border:1px solid #879fac; border-radius:6px; background:white; color:#132c43; max-width:100%; min-width:0; }
+input[type=checkbox] { width:1.2rem; height:1.2rem; flex-shrink:0; }
+button { cursor:pointer; background:#075d73; color:white; font-weight:700; }
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #008daf; outline-offset:3px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); gap:1rem; }
+.check { flex-direction:row; align-items:center; font-weight:400; }
+.muted { color:#506774; }
+.scroll { overflow:auto; }
+table { border-collapse:collapse; width:100%; }
+caption { text-align:left; font-weight:700; padding:.5rem 0; }
+td,th { text-align:left; border-bottom:1px solid #dbe5eb; padding:.6rem; vertical-align:top; }
+th { background:#edf5f8; }
+td { overflow-wrap:anywhere; }
+.directory { min-width:880px; }
+.directory select { width:170px; }
+.toolbar { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; }
+#status { min-height:1.5rem; font-weight:600; }
+.notice { border-left:4px solid #00a2bd; padding-left:1rem; }
+small { display:block; font-weight:400; }
+progress { width:100%; height:1.2rem; accent-color:#08798b; }
+.required { border-left:4px solid #b43a35; padding:.5rem .8rem; background:#fff4f3; }
+.confirmation { border-left:4px solid #bb7900; padding:.5rem .8rem; background:#fff8e9; }
+.optional { border-left:4px solid #598492; padding:.5rem .8rem; background:#eff7f8; }
+.ready { color:#11633c; } .blocked { color:#9c2824; } .needsReview { color:#835200; }
+.validation ul { margin:.4rem 0; padding-left:1.3rem; }
+.comparison { background:#f3f8fa; padding:.6rem; margin-top:1rem; }
+.raw td { white-space:pre-wrap; font-family:monospace; }
+[hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<header><p>REVUE PRIVÉE · PHASE 5.3</p><h1>Décisions avant import</h1><p>Classeur Shark Aquatics · données personnelles à conserver dans le dossier privé.</p></header>
+<main>
+<section class="notice">
+<h2>Comment compléter la revue</h2>
+<ol><li>Parcourez le tableau et ouvrez « Revoir » pour chaque nageur.</li><li>Renseignez les champs obligatoires. Confirmez les ambiguïtés ou choisissez explicitement une valeur inconnue autorisée.</li><li>Choisissez « Inclure » ou « Exclure », puis cochez « Ligne revue ». Consultez les messages restants.</li><li>Enregistrez le fichier JSON dans le dossier privé. Pour reprendre, ouvrez cette page puis chargez ce JSON.</li></ol>
+<p>Cette interface fonctionne hors ligne. Les corrections sont séparées des cellules Excel originales. Fermer la page sans enregistrer perd les modifications.</p>
+<div class="toolbar"><button id="save" type="button">Enregistrer mes décisions JSON</button><label>Reprendre une revue JSON<input id="load" type="file" accept=".json,application/json"></label><button id="saveReadiness" type="button">Enregistrer le bilan privé</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<section>
+<h2>Règles et progression</h2><p id="policyDecision"></p>
+<div class="grid"><label>Pays des téléphones locaux<select id="country"><option value="">À confirmer si un numéro local est conservé</option><option value="TN">Tunisie (+216), confirmé</option></select></label><label>Traitement des tirets avant début<select id="policy"><option value="hold">Décision en attente</option><option value="exclude_pre_start">Exclusion approuvée, preuve conservée</option><option value="all_if_covered">Tous les mois couverts</option></select></label></div>
+<p id="progressText" aria-live="polite"></p><progress id="progress" value="0" max="31" aria-label="Lignes revues"></progress>
+<p id="totals"></p>
+<p><strong>Obligatoire</strong> — valeur requise par l’importeur ou le schéma. <strong>À confirmer</strong> — décision explicite du propriétaire. <strong>Facultatif</strong> — peut rester manquant, selon les indications de la ligne.</p>
+<p>Un contact tuteur peut être omis. Un contact nommé peut être conservé sans téléphone. Aucun accès Parent n’est créé par cette revue.</p>
+</section>
+<section>
+<h2>Tableau des nageurs</h2>
+<label>Afficher<select id="filter"><option value="all">Tous</option><option value="ready">Prêts</option><option value="needsReview">À revoir</option><option value="blocked">Bloqués</option></select></label>
+<p id="filterCount" role="status"></p>
+<div class="scroll" tabindex="0" aria-label="Tableau défilant des nageurs"><table class="directory"><caption>Décisions par ligne Excel</caption><thead><tr><th scope="col">Ligne</th><th scope="col">Nom à importer</th><th scope="col">Niveau évalué</th><th scope="col">Inscription</th><th scope="col">État et points à résoudre</th><th scope="col">Détails</th></tr></thead><tbody id="directory"></tbody></table></div>
+</section>
+<section><h2>Bilan du lot proposé</h2><p id="reconciliation"></p><div class="scroll"><table><caption>Comptes attendus et projection du classeur complet</caption><thead><tr><th>Type de donnée</th><th>Lignes prêtes</th><th>Projection source complète*</th></tr></thead><tbody id="counts"></tbody></table></div><p>* Projection conditionnelle avec toutes les lignes conservées, tous les contacts nommés conservés et les exclusions approuvées. Les décisions finales peuvent modifier ces comptes.</p><p id="paymentCounts"></p><p id="batchWarning"></p><p>Chaque lot contient uniquement les lignes marquées Inclure et Ligne revue. Les lignes en attente restent différées et pourront former un lot ultérieur. Les identités source et les reçus empêchent les doublons entre lots. Toutes les preuves originales sont conservées. Le bilan prépare les décisions et ne lance aucun import.</p></section>
+<div id="rows"></div>
+</main>
+<script id="source" type="application/json">__REVIEW_DATA__</script>
+<script>__REVIEW_SCRIPT__</script>
+</body></html>

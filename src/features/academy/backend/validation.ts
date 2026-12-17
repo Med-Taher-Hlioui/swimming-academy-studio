@@ -1,4 +1,4 @@
-export type Failure = "invalid_input" | "level_review_required" | "unauthenticated" | "forbidden" | "conflict" | "unavailable";
+export type Failure = "invalid_input" | "level_review_required" | "group_archive_blocked" | "unauthenticated" | "forbidden" | "conflict" | "unavailable";
 export class AcademyError extends Error {
   constructor(readonly code: Failure, readonly field?: string) {
     super(code);

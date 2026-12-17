@@ -2,6 +2,8 @@
 
 **Fictional data only. The memory adapter is not secure or suitable for real personal information. Never enter real children's information.**
 
+Open `/dashboard` for the internal demonstration. `/` is the separate Shark Aquatics public preview. All other workspace URLs are unchanged.
+
 ## What works
 
 1. **Swimmers:** search the six seeded aliases; combine with a level filter. Clear filters from the no-results state. Group assignments reflect group edits.

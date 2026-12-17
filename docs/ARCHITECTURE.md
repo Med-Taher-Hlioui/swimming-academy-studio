@@ -16,7 +16,7 @@ Swimming Academy Studio is a fictional demonstration for swimming academy owners
 
 ## Data flow and lifetime
 
-The root layout mounts the demo provider around the existing shell. Each mounted provider creates an isolated memory repository and service; there is no mutable server-global repository. Route wrappers remain Server Components while interactive feature components consume the shared context. No fetch requests or remote services are used.
+The `(workspace)` layout mounts DemoProvider, ContentStudioProvider and DemoGuideProvider around AppShell. The root layout owns only HTML and global CSS. Each mounted provider creates an isolated memory repository and service; there is no mutable server-global repository. Route wrappers remain Server Components while interactive feature components consume the shared context. No fetch requests or remote services are used.
 
 A UI action calls the typed service through the provider. The service reads a cloned repository snapshot, validates a change, saves an updated snapshot and returns recalculated dashboard data. The provider publishes that result to every feature, so navigation to Overview, Swimmers or Groups shows the latest values. Failed validation leaves both repository and shared UI data unchanged. Service writes are queued; the UI also disables overlapping actions.
 
@@ -56,11 +56,11 @@ There is no durable storage, multi-tab synchronization, login, authorization, pa
 
 SHARK AI now provides a template-based Content Studio (Demo Generator, not real AI). See [CONTENT_STUDIO.md](CONTENT_STUDIO.md) for its separate provider/service/repository design and future cloud integration steps. Settings changes only a branding preview; code configuration controls actual workspace branding. The current repository reads/writes whole snapshots, appropriate only for this small single-user demo.
 
-## Future Supabase boundary — not implemented
+## Supabase development boundary
 
 A future repository can implement the same typed persistence boundary, mapping database rows to domain objects. It will require academy-scoped entities, authenticated memberships, row-level authorization, validated server mutations, concurrency protection and transaction-safe capacity checks before holding personal data. Split whole-snapshot access into feature-specific queries as data grows; do not directly expose privileged database credentials to client components.
 
-No Supabase SDK, project, migrations, credentials or connection is included. Verify current official guidance before implementing that future stage.
+The development SSR foundation is now configured for `academy-os-dev`. Workspace session refresh is isolated in `src/proxy.ts`; demo repositories continue to supply application data. See [SUPABASE_DEVELOPMENT_SETUP.md](SUPABASE_DEVELOPMENT_SETUP.md) for the repository audit, environment setup, approved project, CLI linking and local migration review sequence.
 
 ## Validation
 
@@ -77,6 +77,52 @@ The shared shell now includes a prominent Demo Mode banner, a confirmation befor
 
 The walkthrough lives in `src/features/demo`. Its provider captures a baseline when started. Steps require the matching route and observable evidence: opening a seeded group editor, changing attendance, adding an enquiry, generating and saving new content, then scheduling an approved draft. The guide never changes academy records on behalf of the presenter. Restarting the guide captures a new baseline without resetting data.
 
-The mobile menu remounts closed on route changes and supports Escape. Controls have 44px minimum heights; form text is 16px to reduce mobile zoom. Fieldsets and cards allow shrinking; wide tables have keyboard-focusable scroll regions and a mobile hint. Reduced-motion preferences are respected. Global page loading, route error recovery and not-found screens are included. Local action feedback is associated with its originating academy route.
+The mobile menu remounts closed on route changes and supports Escape. Controls have 44px minimum heights; form text is 16px to reduce mobile zoom. Fieldsets and cards allow shrinking; wide tables have keyboard-focusable scroll regions and a mobile hint. Reduced-motion preferences are respected. Workspace loading and route error recovery remain inside `(workspace)`; the root not-found screen links to both public and workspace entry points. Local action feedback is associated with its originating academy route.
 
 Settings now shows a live preview with an explicit reset, without a redundant save-like action. It remains a demonstration of branding rather than a persistent configuration editor. New service-level walkthrough tests cover the presentation sequence; browser rendering and operating-system clipboard behavior are separate checks.
+
+## Public and workspace route boundaries
+
+```text
+src/app/layout.tsx                 shared HTML and global CSS only
+src/app/(public)/layout.tsx        public header/footer and preview metadata
+src/app/(public)/page.tsx          / — Shark Aquatics preview
+src/app/(workspace)/layout.tsx     demo providers, AppShell, noindex/nofollow
+src/app/(workspace)/dashboard/     /dashboard — former homepage
+src/app/(workspace)/swimmers/      /swimmers
+src/app/(workspace)/groups/        /groups
+src/app/(workspace)/attendance/    /attendance
+src/app/(workspace)/registrations/ /registrations
+src/app/(workspace)/shark-ai/       /shark-ai
+src/app/(workspace)/settings/       /settings
+```
+
+Each workspace page exports its own title under the studio title template. Public metadata uses Shark Aquatics, with explicit noindex/follow until a separately approved launch change. The configurable preview flag controls only the notice. No canonical host, real address or business structured data is invented. Preview flag changes never override workspace noindex. Robots metadata is not authentication.
+
+`src/config/public-site.ts` is a typed, static editorial configuration. Brand, nullable contact fields, preview programs and coach profiles are independent of `academy.ts` and fictional repositories. The public homepage is server-rendered, without demo hooks, forms, photos, SDKs or fetching. Its contact CTA scrolls to the explicit contact-placeholder section; it does not send anything. Workspace link prefetch is disabled so a fresh public visit does not prefetch demo routes.
+
+The root layout is shared, so navigating between groups does not require separate HTML documents. The enabled Cache Components feature can retain recently visited routes through hidden React Activity boundaries. Do not rely on navigating to `/` to erase memory. Workspace-to-workspace navigation preserves the existing provider instances; reset remounts their children exactly as before. Full reload/new tab starts a new fictional workspace. Public and workspace branding variables are scoped to their layouts.
+
+The guided tour starts and validates step one at `/dashboard`. Overview navigation, brand link and error recovery use that route. Unknown URLs get a neutral not-found page. Existing services, fixtures, validation rules and Content Studio provider interfaces are unchanged.
+
+## Milestone B public presentation
+
+`src/features/public-site` contains server-rendered presentation primitives, a scoped CSS module and pure contact-link helpers. All editorial copy and nullable contact destinations live in `src/config/public-site.ts`. The public components import no academy fixtures or provider hooks. Abstract lane artwork is local CSS; no network media or font dependency is introduced.
+
+Instagram accepts only an HTTPS profile path on instagram.com/www.instagram.com; WhatsApp links are constructed from configured international digits and an encoded message. Missing/invalid values yield explanatory text, not links. Format validation cannot verify account ownership. No external request happens during rendering, and no message is sent automatically. Configured external links use noopener/noreferrer.
+
+Public indexing is explicitly disabled in the public layout, regardless of the preview banner flag. An owner-approved launch requires an intentional metadata change. Workspace noindex and fictional-memory boundaries are unchanged.
+
+The Turbopack Tailwind loader now matches only `globals.css`. CSS Modules use the native Next.js pipeline, preserving scoped class exports. Keep future Tailwind entry files explicit rather than rewriting every CSS file as global CSS.
+
+## Approved public content boundary (B.1)
+
+The public configuration now includes the original logo path/intrinsic dimensions, French content language and an owner-supplied Google Maps URL. `OfficialLogo` uses the original local file with width/height metadata, automatic rendered height and object containment. No child imagery or remote image source was added. Public text is French via its layout language attribute; workspace language and features are unchanged.
+
+Approved audience and coach information remains editorial configuration, never a projection of fictional Academy OS records. The primary WhatsApp action is a normal external link with an encoded message, not an API or booking system. Directions likewise open the supplied Maps URL without an embed. Existing noindex policy remains explicit.
+
+## V0.2 trial-request boundary
+
+`TrialSessionRequest` is a small client component receiving serializable copy and the official WhatsApp number from the public server page. Its two controlled selects hold enum values in component memory. Pure functions in `trial-request-model.ts` validate selections, generate four message lines and delegate URL encoding to `whatsappLink`. A missing audience produces no external action. No useEffect, fetch, form submission or persistence adapter is involved.
+
+Hero/program/contact anchors lead to this section. Only the explicit external link can open WhatsApp, where the visitor decides whether to send. Age-group/level organization and free/variable-hours rules are editorial facts; the level select labels are request classifications, not a new program taxonomy. Public metadata and workspace provider boundaries are unchanged.

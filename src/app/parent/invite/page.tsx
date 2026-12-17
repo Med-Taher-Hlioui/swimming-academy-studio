@@ -15,13 +15,13 @@ async function Invite({searchParams}:Props) {
   const {data}=await client.auth.getUser();
   if(!data.user?.email_confirmed_at||data.user.is_anonymous)redirect("/parent/login?intent=invite&notice=session");
   const {notice}=await searchParams;
-  return <ParentShell><PageHeading title="Accept a guardian invitation" description="Use the single-use token supplied by the academy. It expires 72 hours after issue and is bound to the verified email on the invitation."/>
-    <ParentNotice code={notice}/><Section title="Invitation token"><form action={acceptInvitation} className="grid max-w-lg gap-4">
-      <label className="grid gap-1 text-sm font-medium">Token<input className="rounded-lg border border-slate-300 px-3 py-2" name="token" type="password" maxLength={43} minLength={43} required autoComplete="off"/></label>
-      <button className="button justify-self-start">Accept invitation</button>
+  return <ParentShell><PageHeading title="Accepter une invitation de responsable" description="Saisissez le jeton à usage unique fourni par l’académie. Il expire après 72 heures et est lié à l’adresse e-mail vérifiée indiquée dans l’invitation."/>
+    <ParentNotice code={notice}/><Section title="Jeton d’invitation"><form action={acceptInvitation} className="grid max-w-lg gap-4">
+      <label className="grid gap-1 text-sm font-medium">Jeton<input className="rounded-lg border border-slate-300 px-3 py-2" name="token" type="password" maxLength={43} minLength={43} required autoComplete="off"/></label>
+      <button className="button justify-self-start">Accepter l’invitation</button>
     </form></Section></ParentShell>;
 }
 export default function Page(props:Props) {
-  return <Suspense fallback={<p className="p-8">Loading invitation…</p>}><Invite {...props}/></Suspense>;
+  return <Suspense fallback={<p className="p-8">Chargement de l’invitation…</p>}><Invite {...props}/></Suspense>;
 }
 

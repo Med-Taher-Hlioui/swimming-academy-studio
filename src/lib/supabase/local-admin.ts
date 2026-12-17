@@ -1,11 +1,11 @@
 import "server-only";
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
-import { workspaceAdminConfig, workspaceParentConfig, workspaceCookies } from "./local-admin-config";
+import { workspaceAdminConfig, workspaceCoachConfig, workspaceParentConfig, workspaceCookies } from "./local-admin-config";
 import { AcademyError } from "../../features/academy/backend/validation";
 
-async function createLocalWorkspaceClient(role: "admin" | "parent") {
-  const config = role === "admin" ? workspaceAdminConfig() : workspaceParentConfig();
+async function createLocalWorkspaceClient(role: "admin" | "parent" | "coach") {
+  const config = role === "admin" ? workspaceAdminConfig() : role === "coach" ? workspaceCoachConfig() : workspaceParentConfig();
   if (!config) throw new AcademyError("unavailable");
   const store = await cookies();
   return createServerClient(config.url, config.publishableKey, {
@@ -24,3 +24,4 @@ async function createLocalWorkspaceClient(role: "admin" | "parent") {
 
 export const createLocalAdminClient = () => createLocalWorkspaceClient("admin");
 export const createLocalParentClient = () => createLocalWorkspaceClient("parent");
+export const createLocalCoachClient = () => createLocalWorkspaceClient("coach");

@@ -9,8 +9,8 @@ export async function reviewPreview(_previous:State, form:FormData):Promise<Stat
     await openAdmin();
     return {preview:readDryRun(form.get("summary"))};
   } catch(error) {
-    if(error instanceof AcademyError && error.code==="invalid_input") return {error:"Use the redacted JSON output of the Phase 2 dry run."};
-    return {error:"An active Admin session is required to review this report."};
+    if(error instanceof AcademyError && error.code==="invalid_input") return {error:"Utilisez le résumé JSON anonymisé de l’essai d’import (phase 2)."};
+    return {error:"Une session administrateur active est nécessaire pour consulter ce rapport."};
   }
 }
 

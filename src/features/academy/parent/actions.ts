@@ -4,6 +4,9 @@ import { redirect } from "next/navigation";
 import { createLocalParentClient } from "../../../lib/supabase/local-admin";
 import { workspaceParentConfig, workspaceCookies } from "../../../lib/supabase/local-admin-config";
 import { authDestination, invitationToken, isUuid } from "./rules";
+import { readKeysFromForm } from "./notifications";
+import { createAcademyPort } from "../backend/server";
+import { parentRepository } from "../backend/repositories";
 
 export async function parentSignIn(form:FormData) {
   const destination=authDestination(form.get("intent"));
@@ -49,3 +52,19 @@ export async function acceptInvitation(form:FormData) {
   redirect(typeof academy==="string"&&isUuid(academy) ? "/parent?academy="+academy : "/parent/invite?notice=invite");
 }
 
+/** Marks feed items read for this parent account only; the database checks the verified parent link. */
+export async function markNotificationsRead(form:FormData) {
+  const academy=form.get("academy"), swimmer=form.get("swimmer");
+  if(!workspaceParentConfig())redirect("/parent/login?notice=unavailable");
+  if(typeof academy!=="string"||!isUuid(academy))redirect("/parent");
+  const keys=readKeysFromForm(form.getAll("key"));
+  const back=(typeof swimmer==="string"&&isUuid(swimmer)?`/parent/children/${swimmer}`:"/parent")+`?academy=${academy}&section=notifications`;
+  if(!keys.length)redirect(back);
+  let ok=false;
+  try {
+    const client=await createLocalParentClient();
+    await parentRepository(createAcademyPort(client),academy).markRead(keys);
+    ok=true;
+  } catch { /* A refused or failed write shows one generic notice. */ }
+  redirect(back+(ok?"":"&notice=read"));
+}

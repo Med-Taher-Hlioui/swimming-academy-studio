@@ -29,7 +29,7 @@ export default function PublicLayout({ children }: { children: ReactNode }) {
     <footer className={`${styles.footer} ${experience.footer}`}>
       <div className={`${styles.container} ${styles.footerInner}`} data-reveal-group>
         <div className={styles.footerBrand} data-reveal="up"><OfficialLogo logo={site.brand.logo} /><p className={styles.footerName}>{site.brand.name}</p><p>{site.footer.note}</p></div>
-        <nav aria-label="Navigation de bas de page" data-reveal="up" data-reveal-order="1">{design.links.map(link => <Link key={link.href} href={link.href}>{link.label}</Link>)}</nav>
+        <nav aria-label="Navigation de bas de page" data-reveal="up" data-reveal-order="1">{design.links.map(link => <Link key={link.href} href={link.href}>{link.label}</Link>)}<Link href="/parent/login" prefetch={false}>Espace famille</Link><Link href="/coach/login" prefetch={false}>Espace entraîneur</Link><Link href="/admin/login" prefetch={false}>Administration</Link></nav>
         <div data-reveal="up" data-reveal-order="2"><p>{publicVenue.name}<br />{publicVenue.address}</p><a href={whatsappLink(site.contact.whatsappNumber, site.contact.whatsappMessage) ?? "#contact"} target="_blank" rel="noopener noreferrer">WhatsApp · {site.contact.phone} ↗</a>{site.contact.instagramUrl && <a href={site.contact.instagramUrl} target="_blank" rel="noopener noreferrer">{site.social.instagramLabel} ↗</a>}<Link prefetch={false} href="/dashboard">{site.navigation.workspace}</Link></div>
       </div>
       <div className={`${styles.container} ${styles.footerBottom}`}><p>© {design.copyrightYear} {design.copyright}</p><a href="#public-top">{site.footer.backToTop} ↑</a></div>

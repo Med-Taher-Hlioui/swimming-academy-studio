@@ -54,3 +54,7 @@ next-env.d.ts
 # Uncleared original media remains local during the development Preview
 /public/brand/
 /public/media/
+
+# Local phase backups and Python caches (never committed)
+/.phase-*-backup/
+__pycache__/

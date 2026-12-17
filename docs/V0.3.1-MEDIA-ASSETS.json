@@ -1,0 +1,336 @@
+{
+  "photos": [
+    {
+      "id": "hero-swimming-lesson",
+      "filename": "WhatsApp Image 2026-10-17 at 01.25.00 (1).jpeg",
+      "sourceBytes": 150212,
+      "sourceReviewId": "P025",
+      "section": "hero",
+      "alt": "Un encadrant et des élèves avec du matériel de flottaison dans la piscine.",
+      "focalPoint": "55% 62%",
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "url": "/media/photos/hero-swimming-lesson-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 98890,
+      "variants": [
+        {
+          "url": "/media/photos/hero-swimming-lesson-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 22096
+        },
+        {
+          "url": "/media/photos/hero-swimming-lesson-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 41058
+        },
+        {
+          "url": "/media/photos/hero-swimming-lesson-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 59316
+        },
+        {
+          "url": "/media/photos/hero-swimming-lesson-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 98890
+        }
+      ],
+      "fallbackUrl": "/media/photos/hero-swimming-lesson-960.webp"
+    },
+    {
+      "id": "program-swimming-technique",
+      "filename": "WhatsApp Image 2026-10-17 at 01.26.01 (1).jpeg",
+      "sourceBytes": 157196,
+      "sourceReviewId": "P031",
+      "section": "programs",
+      "alt": "Un encadrant montre une position des bras à un groupe de nageurs.",
+      "focalPoint": "50% 62%",
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "url": "/media/photos/program-swimming-technique-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 105138,
+      "variants": [
+        {
+          "url": "/media/photos/program-swimming-technique-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 23730
+        },
+        {
+          "url": "/media/photos/program-swimming-technique-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 44178
+        },
+        {
+          "url": "/media/photos/program-swimming-technique-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 64606
+        },
+        {
+          "url": "/media/photos/program-swimming-technique-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 105138
+        }
+      ],
+      "fallbackUrl": "/media/photos/program-swimming-technique-960.webp"
+    },
+    {
+      "id": "program-group-coaching",
+      "filename": "WhatsApp Image 2026-10-17 at 01.25.00 (3).jpeg",
+      "sourceBytes": 178760,
+      "sourceReviewId": "P027",
+      "section": "programs",
+      "alt": "Un encadrant accompagne plusieurs élèves près du bord de la piscine.",
+      "focalPoint": "50% 65%",
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "url": "/media/photos/program-group-coaching-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 124066,
+      "variants": [
+        {
+          "url": "/media/photos/program-group-coaching-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 25912
+        },
+        {
+          "url": "/media/photos/program-group-coaching-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 50844
+        },
+        {
+          "url": "/media/photos/program-group-coaching-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 74488
+        },
+        {
+          "url": "/media/photos/program-group-coaching-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 124066
+        }
+      ],
+      "fallbackUrl": "/media/photos/program-group-coaching-960.webp"
+    },
+    {
+      "id": "academy-personal-coaching",
+      "filename": "WhatsApp Image 2026-10-17 at 01.13.19.jpeg",
+      "sourceBytes": 145698,
+      "sourceReviewId": "P015",
+      "section": "story",
+      "alt": "Échange entre un encadrant et un élève au bord de la piscine.",
+      "focalPoint": "50% 55%",
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "url": "/media/photos/academy-personal-coaching-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 97174,
+      "variants": [
+        {
+          "url": "/media/photos/academy-personal-coaching-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 20966
+        },
+        {
+          "url": "/media/photos/academy-personal-coaching-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 39812
+        },
+        {
+          "url": "/media/photos/academy-personal-coaching-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 58300
+        },
+        {
+          "url": "/media/photos/academy-personal-coaching-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 97174
+        }
+      ],
+      "fallbackUrl": "/media/photos/academy-personal-coaching-960.webp"
+    },
+    {
+      "id": "trial-swimming-session",
+      "filename": "WhatsApp Image 2026-10-17 at 01.26.34 (1).jpeg",
+      "sourceBytes": 151986,
+      "sourceReviewId": "P035",
+      "section": "trial",
+      "alt": "Un encadrant échange avec un petit groupe au bord de l’eau.",
+      "focalPoint": "50% 65%",
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "url": "/media/photos/trial-swimming-session-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 98348,
+      "variants": [
+        {
+          "url": "/media/photos/trial-swimming-session-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 23480
+        },
+        {
+          "url": "/media/photos/trial-swimming-session-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 42500
+        },
+        {
+          "url": "/media/photos/trial-swimming-session-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 61298
+        },
+        {
+          "url": "/media/photos/trial-swimming-session-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 98348
+        }
+      ],
+      "fallbackUrl": "/media/photos/trial-swimming-session-960.webp"
+    },
+    {
+      "id": "location-indoor-pool",
+      "filename": "WhatsApp Image 2026-10-17 at 01.26.51 (3).jpeg",
+      "sourceBytes": 132052,
+      "sourceReviewId": "P040",
+      "section": "contact",
+      "alt": "Vue d’ensemble d’une séance de natation dans une piscine intérieure.",
+      "focalPoint": "50% 60%",
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "url": "/media/photos/location-indoor-pool-960.webp",
+      "width": 960,
+      "height": 1280,
+      "bytes": 86876,
+      "variants": [
+        {
+          "url": "/media/photos/location-indoor-pool-320.webp",
+          "width": 320,
+          "height": 427,
+          "bytes": 18660
+        },
+        {
+          "url": "/media/photos/location-indoor-pool-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 35086
+        },
+        {
+          "url": "/media/photos/location-indoor-pool-640.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 52090
+        },
+        {
+          "url": "/media/photos/location-indoor-pool-960.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 86876
+        }
+      ],
+      "fallbackUrl": "/media/photos/location-indoor-pool-960.webp"
+    }
+  ],
+  "videos": [
+    {
+      "id": "hero-motion-preview",
+      "filename": "WhatsApp Video 2026-10-17 at 01.26.00.mp4",
+      "sourceBytes": 3867762,
+      "startSeconds": 3,
+      "endSeconds": 10,
+      "posterSourceSeconds": 5,
+      "fps": 30,
+      "codec": "H.264 / OpenH264",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "fastStart": true,
+      "sourceReviewId": "V015",
+      "section": "hero",
+      "url": "/media/videos/hero-motion-preview.mp4",
+      "poster": "/media/posters/hero-motion-preview.webp",
+      "posterBytes": 21870,
+      "width": 464,
+      "height": 832,
+      "duration": 7,
+      "bytes": 875781,
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "fallbackUrl": "/media/photos/hero-swimming-lesson-960.webp",
+      "playLabel": "Voir un moment de natation",
+      "description": "Un élève nage vers un encadrant."
+    },
+    {
+      "id": "academy-story-preview",
+      "filename": "WhatsApp Video 2026-10-17 at 01.25.38.mp4",
+      "sourceBytes": 2548263,
+      "startSeconds": 2,
+      "endSeconds": 10,
+      "posterSourceSeconds": 6,
+      "fps": 30,
+      "codec": "H.264 / OpenH264",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "fastStart": true,
+      "sourceReviewId": "V012",
+      "section": "story",
+      "url": "/media/videos/academy-story-preview.mp4",
+      "poster": "/media/posters/academy-story-preview.webp",
+      "posterBytes": 27352,
+      "width": 464,
+      "height": 832,
+      "duration": 8,
+      "bytes": 1001767,
+      "approval": {
+        "status": "approved",
+        "declaredBy": "academy_owner",
+        "date": "2026-11-09"
+      },
+      "fallbackUrl": "/media/photos/academy-personal-coaching-960.webp",
+      "playLabel": "Voir un moment d’accompagnement",
+      "description": "Un encadrant guide la position des bras d’un élève au bord de l’eau."
+    }
+  ]
+}

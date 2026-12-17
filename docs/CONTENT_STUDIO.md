@@ -46,7 +46,7 @@ The module lives under `src/features/content-studio`, separate from academy mana
 - `content-provider.tsx`: shared browser state, pending actions, feedback and generation results.
 - UI components: generation form, example cards, draft editor cards, copy controls and weekly calendar.
 
-The root layout mounts ContentStudioProvider inside the existing resettable DemoProvider. Drafts, generated examples and calendar selection survive client navigation. The existing **Reset demo data** action remounts the content provider, clearing its repository. Reload and a new tab also start empty. There is no localStorage, cookie, database or server write. Unsaved draft editor text is local to its component and can be discarded or lost when navigating away.
+The `(workspace)` layout mounts ContentStudioProvider inside the existing resettable DemoProvider. Drafts, generated examples and calendar selection survive client navigation. The existing **Reset demo data** action remounts the content provider, clearing its repository. Reload and a new tab also start empty. There is no localStorage, cookie, database or server write. Unsaved draft editor text is local to its component and can be discarded or lost when navigating away.
 
 **In-memory demo data is not secure or suitable for real personal information. Never enter real children's details or identifiable event descriptions.** The feature deliberately has no media upload.
 
